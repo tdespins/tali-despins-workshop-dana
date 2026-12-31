@@ -1,0 +1,129 @@
+date,description,category,amount
+2026-09-01,Rent,Housing,2300
+2026-09-01,Bus pass,Transport,110
+2026-09-03,StreamBox,Subscriptions,49.9
+2026-09-03,Night out,Going out,101.91
+2026-09-04,Green Market,Groceries,136.03
+2026-09-05,TuneCloud,Subscriptions,24.9
+2026-09-05,QuickBite delivery,Food delivery,63.95
+2026-09-05,Campus coffee,Coffee,16
+2026-09-06,QuickBite delivery,Food delivery,56.48
+2026-09-07,Green Market,Groceries,98.57
+2026-09-09,QuickBite delivery,Food delivery,69.01
+2026-09-10,QuickBite delivery,Food delivery,81.06
+2026-09-10,Campus coffee,Coffee,12
+2026-09-11,Green Market,Groceries,81.61
+2026-09-13,Campus coffee,Coffee,16
+2026-09-14,Green Market,Groceries,83.78
+2026-09-15,QuickBite delivery,Food delivery,62.11
+2026-09-17,Night out,Going out,123.69
+2026-09-18,Green Market,Groceries,74.62
+2026-09-19,Campus coffee,Coffee,14
+2026-09-20,Campus coffee,Coffee,12
+2026-09-21,Green Market,Groceries,136.45
+2026-09-25,Green Market,Groceries,136.81
+2026-09-25,QuickBite delivery,Food delivery,56.37
+2026-09-27,Campus coffee,Coffee,14
+2026-09-28,Green Market,Groceries,77.56
+2026-09-29,Campus coffee,Coffee,12
+2026-10-01,Rent,Housing,2300
+2026-10-01,Bus pass,Transport,110
+2026-10-01,Campus coffee,Coffee,14
+2026-10-02,Green Market,Groceries,108.16
+2026-10-03,StreamBox,Subscriptions,49.9
+2026-10-03,Campus coffee,Coffee,12
+2026-10-05,TuneCloud,Subscriptions,24.9
+2026-10-05,Green Market,Groceries,103.87
+2026-10-05,Campus coffee,Coffee,16
+2026-10-08,Night out,Going out,65.01
+2026-10-09,NoteGenius app,Subscriptions,59.9
+2026-10-09,Green Market,Groceries,134.12
+2026-10-09,QuickBite delivery,Food delivery,64.78
+2026-10-10,QuickBite delivery,Food delivery,72.88
+2026-10-12,Green Market,Groceries,77.46
+2026-10-12,Campus coffee,Coffee,14
+2026-10-15,Night out,Going out,125.66
+2026-10-16,Green Market,Groceries,103.53
+2026-10-17,QuickBite delivery,Food delivery,60.82
+2026-10-19,Green Market,Groceries,104.95
+2026-10-19,Campus coffee,Coffee,14
+2026-10-21,Campus coffee,Coffee,14
+2026-10-23,Green Market,Groceries,95.44
+2026-10-23,Campus coffee,Coffee,14
+2026-10-26,Green Market,Groceries,93.81
+2026-10-28,Campus coffee,Coffee,14
+2026-10-30,Green Market,Groceries,94.35
+2026-11-01,Rent,Housing,2300
+2026-11-01,Bus pass,Transport,110
+2026-11-02,Green Market,Groceries,118.18
+2026-11-03,StreamBox,Subscriptions,49.9
+2026-11-03,StreamBox,Subscriptions,49.9
+2026-11-05,TuneCloud,Subscriptions,24.9
+2026-11-06,Green Market,Groceries,120.38
+2026-11-06,Campus coffee,Coffee,16
+2026-11-09,NoteGenius app,Subscriptions,59.9
+2026-11-09,Green Market,Groceries,130.7
+2026-11-11,Campus coffee,Coffee,16
+2026-11-13,Green Market,Groceries,138.58
+2026-11-14,QuickBite delivery,Food delivery,80.91
+2026-11-16,Green Market,Groceries,94.58
+2026-11-16,Campus coffee,Coffee,12
+2026-11-18,QuickBite delivery,Food delivery,61.78
+2026-11-18,Campus coffee,Coffee,14
+2026-11-19,Night out,Going out,146.79
+2026-11-20,Green Market,Groceries,108.5
+2026-11-20,Campus coffee,Coffee,16
+2026-11-23,Green Market,Groceries,99.34
+2026-11-24,Campus coffee,Coffee,16
+2026-11-26,Campus coffee,Coffee,12
+2026-11-26,Night out,Going out,140.41
+2026-11-27,Green Market,Groceries,70.07
+2026-11-27,QuickBite delivery,Food delivery,67.24
+2026-11-28,QuickBite delivery,Food delivery,69.4
+2026-11-29,QuickBite delivery,Food delivery,62.68
+2026-11-29,Campus coffee,Coffee,14
+2026-11-30,Green Market,Groceries,103.57
+2026-11-30,QuickBite delivery,Food delivery,61.05
+2026-12-01,Rent,Housing,2300
+2026-12-01,Bus pass,Transport,110
+2026-12-01,QuickBite delivery,Food delivery,68.19
+2026-12-02,QuickBite delivery,Food delivery,56.54
+2026-12-02,Campus coffee,Coffee,14
+2026-12-03,StreamBox,Subscriptions,49.9
+2026-12-03,QuickBite delivery,Food delivery,57.74
+2026-12-03,Night out,Going out,115.95
+2026-12-04,Green Market,Groceries,101.04
+2026-12-04,QuickBite delivery,Food delivery,74.58
+2026-12-05,TuneCloud,Subscriptions,24.9
+2026-12-05,QuickBite delivery,Food delivery,66.11
+2026-12-05,Campus coffee,Coffee,14
+2026-12-06,QuickBite delivery,Food delivery,56.35
+2026-12-06,Campus coffee,Coffee,12
+2026-12-07,Green Market,Groceries,120.5
+2026-12-07,QuickBite delivery,Food delivery,64.74
+2026-12-08,QuickBite delivery,Food delivery,77.36
+2026-12-09,NoteGenius app,Subscriptions,59.9
+2026-12-09,Campus coffee,Coffee,12
+2026-12-10,QuickBite delivery,Food delivery,66.14
+2026-12-10,Night out,Going out,107.69
+2026-12-11,Green Market,Groceries,102.5
+2026-12-11,QuickBite delivery,Food delivery,73.33
+2026-12-12,QuickBite delivery,Food delivery,56.58
+2026-12-14,Green Market,Groceries,108.19
+2026-12-14,QuickBite delivery,Food delivery,74.47
+2026-12-17,Night out,Going out,136.67
+2026-12-18,Green Market,Groceries,83.75
+2026-12-19,QuickBite delivery,Food delivery,76.43
+2026-12-20,Campus coffee,Coffee,14
+2026-12-21,Green Market,Groceries,133.75
+2026-12-21,QuickBite delivery,Food delivery,64.27
+2026-12-23,QuickBite delivery,Food delivery,67.92
+2026-12-24,QuickBite delivery,Food delivery,55.82
+2026-12-25,Green Market,Groceries,116.45
+2026-12-25,QuickBite delivery,Food delivery,72.57
+2026-12-27,QuickBite delivery,Food delivery,76.63
+2026-12-27,Campus coffee,Coffee,16
+2026-12-28,Green Market,Groceries,127.7
+2026-12-28,QuickBite delivery,Food delivery,78.42
+2026-12-30,Campus coffee,Coffee,12
+2026-12-31,QuickBite delivery,Food delivery,55.25

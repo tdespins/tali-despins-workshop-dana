@@ -1,0 +1,13 @@
+MY DETAILS (made up for a demo)
+
+Name: Dana Example
+Personal email: dana.reads@mail.example
+University email: dana.e@campus.example
+Studying: Psychology, second year
+I can travel from 1 September. I need to be home by February.
+Languages: Hebrew (native), English (very good), Spanish (beginner)
+
+Why I want to go:
+- their sleep and memory lab. I read about it for my survey project
+- I want to study in English
+- I've never lived away from home

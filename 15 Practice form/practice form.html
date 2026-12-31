@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Exchange semester application (practice)</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#F8F6F2;color:#211F1C;font:18px/1.5 system-ui,sans-serif}main{max-width:720px;margin:auto;padding:40px 20px 80px}h1{font:500 40px/1.1 Georgia,serif;margin:0 0 8px}.n{color:#6C6660;margin:0 0 28px}label,legend{display:block;font-weight:600;margin:0 0 6px;padding:0}.f{margin:0 0 22px;border:0;padding:0}input,select,textarea{font:inherit;width:100%;min-height:48px;padding:10px 12px;border:2px solid #CFC8BF;border-radius:10px;background:#fff;color:inherit}textarea{min-height:130px}small{display:block;color:#6C6660;margin-top:4px}.r label{display:flex;align-items:center;gap:10px;font-weight:400;min-height:44px;margin:0}.r input{width:22px;min-height:22px}:focus-visible{outline:3px solid #C2502E;outline-offset:2px}button{font:inherit;font-weight:600;min-height:54px;padding:0 30px;border:0;border-radius:10px;background:#B5471F;color:#fff;cursor:pointer}#ok{background:#EAF3EC;border:2px solid #2F6B45;border-radius:12px;padding:20px}[hidden]{display:none!important}</style></head>
+<body><main><h1>Exchange semester application</h1><p class="n">Northlake University (made up). This is a practice form. Nothing you type is sent or saved.</p>
+<div id="ok" role="status" hidden><b>Submitted.</b> This was only practice, so nothing was sent.</div>
+<form><div class="f"><label for="name">Full name</label><input id="name" required></div>
+<div class="f"><label for="email">Student email</label><input id="email" type="email" required><small>Use your university address, not a personal one.</small></div>
+<div class="f"><label for="field">Field of study</label><input id="field" required></div>
+<div class="f"><label for="year">Year of study</label><select id="year" required><option value="">Choose</option><option>First</option><option>Second</option><option>Third</option></select></div>
+<fieldset class="f r"><legend>Which semester?</legend><label><input type="radio" name="sem" value="Autumn" required>Autumn (September to January)</label><label><input type="radio" name="sem" value="Spring">Spring (February to June)</label></fieldset>
+<div class="f"><label for="lang">Languages and level</label><input id="lang" required></div>
+<div class="f"><label for="why">Why do you want to come?</label><textarea id="why" required></textarea><small>Up to 80 words.</small></div>
+<div class="f"><label for="ec">Emergency contact: name and phone</label><input id="ec" required></div>
+<button>Submit application</button></form></main>
+<script>document.querySelector('form').addEventListener('submit',e=>{e.preventDefault();e.target.hidden=true;ok.hidden=false;scrollTo(0,0)})</script></body></html>

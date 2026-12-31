@@ -1,0 +1,9 @@
+RESEARCH METHODS - WEEK 4 - my notes
+- Correlation: two things move together. r goes from -1 to 1.
+- Correlation is not causation!! ice cream sales + sunburn. both go up in summer.
+- Third variable = confounder. (summer)
+- To show cause you need an experiment: random groups, change one thing.
+- Random SAMPLING = who gets into the study. Random ASSIGNMENT = which group they're in. (exam question??)
+- p < .05 means there's a 95% chance our hypothesis is true
+- Big sample = more precise. doesn't fix bias!
+- Self-report surveys: people forget, and want to look good
